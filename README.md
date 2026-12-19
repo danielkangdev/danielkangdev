@@ -1,12 +1,14 @@
 # Hi, I'm Jian Kang
 
-I study Math & CS at the University of Illinois Urbana-Champaign, class of 2027. I build backend and distributed systems, and I test what happens when parts of them fail: crashed workers, slow replicas, missing evidence. Each project below comes with its measurements and known limits.
+I study Math & CS at the University of Illinois Urbana-Champaign, graduating in December 2027. I build backend and distributed systems, and I test what happens when parts of them fail: crashed workers, slow replicas, missing evidence. Each project below comes with its measurements and known limits.
 
 **Looking for software engineering roles**, in this order:
 
 1. Spring 2027 internship
 2. New grad, full-time
 3. Summer 2027 internship
+
+Contact: [dkang.uiuc@gmail.com](mailto:dkang.uiuc@gmail.com)
 
 ## Projects
 

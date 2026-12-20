@@ -20,11 +20,11 @@ A background job queue built on PostgreSQL, in TypeScript. When a worker crashes
 - 3.3 ms median wake-up with `LISTEN/NOTIFY`, against 447 ms for fixed polling
 
 ### [SearchAgg](https://github.com/danielkangdev/searchagg)
-A search aggregation service in Go, using only the standard library. It queries 64 shards at once and still answers when some are slow or down, using hedged requests, request coalescing and partial results.
+A sharded search engine in Go, using only the standard library: its own index and BM25 ranking over 220,392 Wikipedia articles, with two copies of every shard. It still answers when copies are stopped or the load is too high.
 
-- Failed requests cut from 6.61% to at most 0.02% per run, and median p95 latency from 350 ms to 66 ms
-- About 5% extra requests sent to get there
-- Measured on a simulated cluster with injected faults
+- 1,200 queries/s on a laptop with at least 99% complete answers, in each of four load tests
+- 99.9-100% complete answers after one copy of a shard is killed at 840 queries/s, and 93-97% at 1,260
+- At twice the load it can carry, admission control raises complete answers from about 25% to 62% and 86% in two runs
 
 ### [Paper RAG](https://github.com/danielkangdev/paper-rag)
 Question answering over research papers and internal documents, in Python. Answers cite the paper, section and page, and it declines when the evidence is weak.

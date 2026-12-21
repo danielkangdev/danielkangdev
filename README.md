@@ -1,16 +1,14 @@
 # Hi, I'm Jian Kang
 
-I study Math & CS at the University of Illinois Urbana-Champaign, graduating in December 2026. I build backend and distributed systems, and I test what happens when parts of them fail: crashed workers, slow replicas, missing evidence. Each project below comes with its measurements and known limits.
-
-**Looking for software engineering roles**, in this order:
-
-1. Spring 2027 internship
-2. New grad, full-time
-3. Summer 2027 internship
-
-Contact: [dkang.uiuc@gmail.com](mailto:dkang.uiuc@gmail.com)
+- 🎓 Math & CS at the University of Illinois Urbana-Champaign, graduating in December 2026
+- 🛠️ I build backend and distributed systems, and I test what happens when parts of them fail: crashed workers, slow replicas, missing evidence
+- 💻 Mostly Go, Python, TypeScript and PostgreSQL
+- 🔍 **Looking for software engineering roles**: Spring 2027 internship · New grad full-time · Summer 2027 internship
+- 📫 [dkang.uiuc@gmail.com](mailto:dkang.uiuc@gmail.com) · [LinkedIn](https://www.linkedin.com/in/danie1kang)
 
 ## Projects
+
+Each project comes with its measurements and known limits.
 
 ### [TaskRelay](https://github.com/danielkangdev/taskrelay)
 A background job queue built on PostgreSQL, in TypeScript. When a worker crashes, its job goes back to the queue and another worker runs it.

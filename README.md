@@ -4,7 +4,7 @@
 - 🛠️ I build backend and distributed systems, and I test what happens when parts of them fail: crashed workers, slow replicas, missing evidence
 - 💻 Mostly Go, Python, TypeScript and PostgreSQL
 - 🔍 **Looking for software engineering roles**: Spring 2027 internship · New grad full-time · Summer 2027 internship
-- 📫 [dkang.uiuc@gmail.com](mailto:dkang.uiuc@gmail.com) · [LinkedIn](https://www.linkedin.com/in/danie1kang)
+- 📫 [dkang.uiuc@gmail.com](mailto:dkang.uiuc@gmail.com) · [LinkedIn](https://www.linkedin.com/in/danielkangdev)
 
 ## Projects
 

@@ -1,4 +1,4 @@
-# Hi, I'm Jian (Daniel) Kang
+# Hi, I'm Daniel Kang
 
 - 🎓 Math & CS at the University of Illinois Urbana-Champaign, graduating in December 2026
 - 🛠️ I build backend and distributed systems, and I test what happens when parts of them fail: crashed workers, slow replicas, missing evidence

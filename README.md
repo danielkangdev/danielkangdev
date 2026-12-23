@@ -1,6 +1,6 @@
 # Hi, I'm Daniel Kang
 
-- 🎓 Math & CS at the University of Illinois Urbana-Champaign, graduating in December 2026
+- 🎓 B.S. in Math & CS, University of Illinois Urbana-Champaign, December 2026
 - 🛠️ I build backend and distributed systems, and I test what happens when parts of them fail: crashed workers, slow replicas, missing evidence
 - 💻 Mostly Go, Python, TypeScript and PostgreSQL
 - 🔍 **Looking for software engineering roles**: Spring 2027 internship · New grad full-time · Summer 2027 internship

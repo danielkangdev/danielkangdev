@@ -3,7 +3,7 @@
 - 🎓 B.S. in Math & CS, University of Illinois Urbana-Champaign, December 2026
 - 🛠️ I build backend and distributed systems, and I test what happens when parts of them fail: crashed workers, slow replicas, missing evidence
 - 💻 Mostly Go, Python, TypeScript and PostgreSQL
-- 🔍 **Looking for software engineering roles**: Spring 2027 internship · New grad full-time · Summer 2027 internship
+- 🔍 **Looking for software engineering roles**: New grad full-time · Internships open to recent graduates (Spring / Summer 2027)
 - 📫 [dkang.uiuc@gmail.com](mailto:dkang.uiuc@gmail.com) · [LinkedIn](https://www.linkedin.com/in/danielkangdev)
 
 ## Projects

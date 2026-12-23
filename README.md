@@ -31,6 +31,10 @@ Question answering over research papers and internal documents, in Python. Answe
 - Document-level permissions, with no unauthorized results in 8,160 checked hits
 - Available through a CLI, a REST API and an MCP server
 
+## Writing
+
+- [A timeout is not a failure](https://github.com/danielkangdev/articles/tree/main/unknown-outcome): six ways to handle a payment call that never answered, tested against 15 kinds of failure
+
 ## Tools used in these projects
 
 Go, Python, TypeScript, Node.js, PostgreSQL, SQLite, Qdrant, FastAPI, Fastify, Docker, GitHub Actions, Prometheus

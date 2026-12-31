@@ -31,6 +31,14 @@ Question answering over research papers and internal documents, in Python. Answe
 - Document-level permissions, with no unauthorized results in 8,160 checked hits
 - Available through a CLI, a REST API and an MCP server
 
+## Open source
+
+Pull requests merged into other projects:
+
+- [pg-boss #1085](https://github.com/timgit/pg-boss/pull/1085) (PostgreSQL job queue for Node.js): events for when the `LISTEN/NOTIFY` connection drops and when it comes back, released in 12.44.0
+- [SQLFluff #9826](https://github.com/sqlfluff/sqlfluff/pull/9826) (SQL linter and formatter): parsing for Oracle sharded and duplicated tables, consistent-hash partitions and `TABLESPACE SET`
+- [Girru #530](https://github.com/Dpro-at/Girru/pull/530) (open-source AI bot): Simplified Chinese text for setup, sign-in and shared labels
+
 ## Writing
 
 - [A timeout is not a failure](https://github.com/danielkangdev/articles/tree/main/unknown-outcome): six ways to handle a payment call that never answered, tested against 15 kinds of failure

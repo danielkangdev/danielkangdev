@@ -41,7 +41,7 @@ Pull requests merged into other projects:
 
 ## Writing
 
-- [A timeout is not a failure](https://github.com/danielkangdev/articles/tree/main/unknown-outcome): six ways to handle a payment call that never answered, tested against 15 kinds of failure
+- [Does Claude Sonnet still need a CLAUDE.md?](https://github.com/danielkangdev/articles/tree/main/claude-md): four versions of one model on 12 tasks that depend on rules hidden in the documents, with and without the file
 
 ## Tools used in these projects
 

@@ -41,7 +41,7 @@ Pull requests merged into other projects:
 
 ## Writing
 
-- [Does Claude Sonnet still need a CLAUDE.md?](https://github.com/danielkangdev/articles/tree/main/claude-md): four versions of one model on 12 tasks that depend on rules hidden in the documents, with and without the file
+- [When a coding agent guesses, does it tell you?](https://github.com/danielkangdev/articles/tree/main/claude-md): four versions of Claude Sonnet on 12 tasks that leave questions open, 624 runs
 
 ## Tools used in these projects
 

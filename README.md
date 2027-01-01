@@ -36,6 +36,7 @@ Question answering over research papers and internal documents, in Python. Answe
 Pull requests merged into other projects:
 
 - [pg-boss #1085](https://github.com/timgit/pg-boss/pull/1085) (PostgreSQL job queue for Node.js): events for when the `LISTEN/NOTIFY` connection drops and when it comes back, released in 12.44.0
+- [Inspect Scout #1103](https://github.com/meridianlabs-ai/inspect_scout/pull/1103) (transcript analysis for AI agents): keeps the last tool results before a context compaction or at the end of a session, which were missing from imported Claude Code and Codex sessions
 - [SQLFluff #9826](https://github.com/sqlfluff/sqlfluff/pull/9826) (SQL linter and formatter): parsing for Oracle sharded and duplicated tables, consistent-hash partitions and `TABLESPACE SET`
 - [Girru #530](https://github.com/Dpro-at/Girru/pull/530) (open-source AI bot): Simplified Chinese text for setup, sign-in and shared labels
 
